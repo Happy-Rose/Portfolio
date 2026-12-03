@@ -18,9 +18,10 @@
 - [🙏 Acknowledgements](#acknowledgements)
 - [📝 License](#license)
 
-# "Portfolio mobile setup" Project
+# "Portfolio: finish mobile version" Project
 
-This is a simple mobile-first portfolio setup I built from scratch using HTML and CSS. It puts my navigation bar, short bio, custom background shapes, and social media links all in one clean layout that adapts smoothly between mobile and desktop screens.
+This is a responsive mobile-first portfolio website I built from scratch using HTML and CSS. It showcases my navigation bar, introduction, featured projects (Works), About Myself skills section, and social media links in a clean layout that adapts smoothly between mobile and desktop screens.
+
 
 ## Built With
 
@@ -33,7 +34,7 @@ This is a simple mobile-first portfolio setup I built from scratch using HTML an
 ### Key Features
 
 * HTML & CSS Basics: Structuring a clean webpage with semantic tags and styling layouts, colors, and spacing from scratch.
-* Mobile-First Responsive Design: Adapting the layout smoothly between mobile (375px) and desktop (768px) screens using Flexbox and media queries.
+* Mobile-First Responsive Design: Adapts the layout smoothly between mobile (375px) and desktop (768px) screens using Flexbox, CSS Grid, and media queries.
 * SVG & Icon Integration: Adding custom SVG background shapes and social media icons with smooth hover effects.
 
 ## Getting Started
@@ -71,24 +72,22 @@ No tests are configured for this project
 
 ### Deployment
 
-You can depoly this project using:
+You can deploy this project using:
 
 * Github Pages
 
 ## Author
 
-* Github: [@Happy_Rose](https://github.com/Happy-Rose)
+* Github: [@Happy-Rose](https://github.com/Happy-Rose)
 
 ## Future Feature
 
-* Works Section: Add project cards showing my completed websites, descriptions, and the tools used to build them.
-* About Myself Section: Add a section sharing my background, skills, and programming languages.
 * Contact Form: Add a simple contact section so visitors can send me messages directly.
 * Interactive Mobile Menu: Make the mobile menu icon interactive so users can open and close the navigation links on small screens.
 
 ## Contributing
 
-Contributions, issuses, and features request are welcome!
+Contributions, issues, and features request are welcome!
 Feel free to check the [issues page](https://github.com/Happy-Rose/Portfolio/issues)
 
 ## Show your support
@@ -97,7 +96,7 @@ If you like this project give it a star
 
 ## Acknowledgements
 
-I would like to thank Mindbyte Academy their guidance and framework for this project
+I would like to thank Mindbyte Academy for their guidance and framework for this project
 
 ## License
 

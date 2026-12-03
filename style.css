@@ -1,6 +1,6 @@
 body {
   margin: 0%;
-  font-family: 'Poppins', sans-serif;
+  font-family: Poppins, sans-serif;
   background-color: #f7f7f9;
   box-sizing: border-box;
 }
@@ -42,7 +42,7 @@ nav a {
   flex-direction: column;
   background-color: #fff;
   border-bottom-left-radius: 18%;
-  padding: 5% 18% 5%;
+  padding: 5% 18%;
   background-repeat: no-repeat;
   background-size: contain;
   background-position: center;
@@ -274,7 +274,7 @@ nav a:hover,
   cursor: not-allowed;
 }
 
-@media (min-width: 768px) {
+@media (width >= 768px) {
   .menu {
     display: none;
   }

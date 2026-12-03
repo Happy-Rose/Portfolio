@@ -127,7 +127,7 @@ nav a:hover,
 }
 
 .data li {
- list-style: none;
+  list-style: none;
 }
 
 .tech-tags li {
@@ -183,9 +183,7 @@ nav a:hover,
   list-style: none;
   align-items: center;
   align-self: start;
-
 }
-
 
 .projects button {
   background-color: #fff;
@@ -215,6 +213,7 @@ nav a:hover,
 .about p {
   font-size: small;
 }
+
 .about .connect {
   font-size: 16px;
   color: #7f8cff;
@@ -275,7 +274,6 @@ nav a:hover,
   cursor: not-allowed;
 }
 
-
 @media (min-width: 768px) {
   .menu {
     display: none;
@@ -310,8 +308,8 @@ nav a:hover,
   }
 
   .projects > :not(img) {
-  margin-left: 4%;
-  margin-right: 4%;
+    margin-left: 4%;
+    margin-right: 4%;
   }
   
   .projects img {
